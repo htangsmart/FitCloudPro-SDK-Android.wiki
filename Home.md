@@ -33,5 +33,19 @@ dependencies {
     implementation files('../aar/libraryCompat2_v2.0.0-alpha02.00.aar')
 }
 ```
+# 2.Permission
 
-# 2.Initialize
+Refer to [RxAndroidBLE](https://github.com/dariuszseweryn/RxAndroidBle#permissions)
+
+Although `BLUETOOTH` and `BLUETOOTH_ADMIN` permissions are replaced by `BLUETOOTH_SCAN` and `BLUETOOTH_CONNECT` permissions in Android 12 and above. But some Android 12 systems still need to add two permissions, like this:
+
+```
+<uses-permission
+        android:name="android.permission.BLUETOOTH"
+        tools:node="replace"/>
+<uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        tools:node="replace"/>
+```
+
+# 3.Initialize
