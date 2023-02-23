@@ -33,7 +33,7 @@ dependencies {
     implementation files('../aar/libraryCompat2_v2.0.0-alpha02.00.aar')
 }
 ```
-# 2.Permission
+# 2.Setting Permission
 
 Refer to [RxAndroidBLE](https://github.com/dariuszseweryn/RxAndroidBle#permissions)
 
@@ -49,8 +49,7 @@ Although `BLUETOOTH` and `BLUETOOTH_ADMIN` permissions are replaced by `BLUETOOT
         tools:node="replace"/>
 ```
 
-# 3.Initialize
-
+# 3.Initialize SDK
 The following steps are required to initialize the SDK:
 1. Configure log
 2. Create a `FcSDK` singleton instance
