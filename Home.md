@@ -32,10 +32,15 @@ Device Features:
 
 [Hand washing reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fchandwashingreminderconfig)
 
-[Screen setting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+[Screen settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
 
-[Vibrate setting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+[Vibrate settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
 
 
+
+
+[Setting language](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-language)
+
+[Setting exercise goal](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-exercise-goal)
 
 
