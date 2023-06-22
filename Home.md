@@ -1,6 +1,7 @@
 Welcome to the FitCloudPro-SDK-Android wiki!
 
 Device Features:
+
 [Notification]()
 
 [Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcpageconfig)
