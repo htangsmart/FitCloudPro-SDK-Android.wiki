@@ -43,4 +43,8 @@ Device Features:
 
 [Setting exercise goal](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-exercise-goal)
 
+[Request battery](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#request-battery)
+
+[Device reset,reboot,shutdown](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#device-resetrebootshutdown)
+
 
