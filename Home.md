@@ -1,6 +1,7 @@
 Welcome to the FitCloudPro-SDK-Android wiki!
 
 Device Features:
+[Notification]()
 
 [Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcpageconfig)
 
@@ -11,4 +12,29 @@ Device Features:
 [Length unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
 
 [Temperature unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
+
+[Health data monitor](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fchealthmonitorconfig)
+
+[Sedentary reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcsedentaryconfig)
+
+[Heart rate alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcheartratealarmconfig)
+
+[Blood pressure alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcbloodpressurealarmconfig)
+
+[Turn wrist lighting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcturnwristlightingconfig)
+
+[DND](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcdndconfig)
+
+[Women's Health](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcwomenhealthconfig)
+
+[Protection reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcprotectionreminderconfig)
+
+[Hand washing reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fchandwashingreminderconfig)
+
+[Screen setting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+
+[Vibrate setting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+
+
+
 
