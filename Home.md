@@ -47,4 +47,8 @@ Device Features:
 
 [Device reset,reboot,shutdown](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#device-resetrebootshutdown)
 
+[Setting qr codes](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-qr-codes)
+
+[Setting weather](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-weather)
+
 
