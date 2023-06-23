@@ -4,37 +4,37 @@ Device Features:
 
 [Notification]()
 
-[Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcpageconfig)
+[Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcpageconfig)
 
-[Wear left or right hand](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
+[Wear left or right hand](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcfunctionconfig)
 
-[Time format](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
+[Time format](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcfunctionconfig)
 
-[Length unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
+[Length unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcfunctionconfig)
 
-[Temperature unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcfunctionconfig)
+[Temperature unit](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcfunctionconfig)
 
-[Health data monitor](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fchealthmonitorconfig)
+[Health data monitor](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fchealthmonitorconfig)
 
-[Sedentary reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcsedentaryconfig)
+[Sedentary reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcsedentaryconfig)
 
-[Heart rate alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcheartratealarmconfig)
+[Heart rate alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcheartratealarmconfig)
 
-[Blood pressure alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcbloodpressurealarmconfig)
+[Blood pressure alarm](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcbloodpressurealarmconfig)
 
-[Turn wrist lighting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcturnwristlightingconfig)
+[Turn wrist lighting](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcturnwristlightingconfig)
 
-[DND](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcdndconfig)
+[DND](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcdndconfig)
 
-[Women's Health](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcwomenhealthconfig)
+[Women's Health](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcwomenhealthconfig)
 
-[Protection reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcprotectionreminderconfig)
+[Protection reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcprotectionreminderconfig)
 
-[Hand washing reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fchandwashingreminderconfig)
+[Hand washing reminder](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fchandwashingreminderconfig)
 
-[Screen settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+[Screen settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcscreenvibrateconfig)
 
-[Vibrate settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/4.Device-info-and-configs#fcscreenvibrateconfig)
+[Vibrate settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcscreenvibrateconfig)
 
 
 
