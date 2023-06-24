@@ -51,9 +51,9 @@ Welcome to the FitCloudPro-SDK-Android wiki!
 
 [Setting weather](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-weather)
 
-[Setting Alarms]
+[Setting alarms](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-alarms)
 
-[Setting Contacts]
+[Setting contacts](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-contacts)
 
 ### Unusual features
 
