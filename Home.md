@@ -1,6 +1,6 @@
 Welcome to the FitCloudPro-SDK-Android wiki!
 
-Device Features:
+### Common features:
 
 [Notification]()
 
@@ -51,4 +51,14 @@ Device Features:
 
 [Setting weather](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-weather)
 
+[Setting Alarms]
 
+[Setting Contacts]
+
+### Unusual features
+
+Setting Schedules
+
+Setting Habits
+
+### Customized features
