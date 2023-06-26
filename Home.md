@@ -2,6 +2,8 @@ Welcome to the FitCloudPro-SDK-Android wiki!
 
 ### Common features:
 
+[Sync data](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/05.Sync-Data)
+
 [Notification]()
 
 [Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcpageconfig)
@@ -62,3 +64,7 @@ Setting Schedules
 Setting Habits
 
 ### Customized features
+
+Photovoltaic
+
+Cricket
