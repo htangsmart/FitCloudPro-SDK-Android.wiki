@@ -63,6 +63,8 @@ Setting Schedules
 
 Setting Habits
 
+Sport Connectivity
+
 ### Customized features
 
 Photovoltaic
