@@ -1,10 +1,11 @@
 Welcome to the FitCloudPro-SDK-Android wiki!
 
 ### Common features:
-
 [Sync data](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/05.Sync-Data)
 
-[Notification]()
+[RealTime data](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/06.RealTime-data)
+
+[Notification and message](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/07.Notification-and-Message)
 
 [Page display config](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcpageconfig)
 
@@ -38,9 +39,6 @@ Welcome to the FitCloudPro-SDK-Android wiki!
 
 [Vibrate settings](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/04.Device-info-and-configs#fcscreenvibrateconfig)
 
-
-
-
 [Setting language](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-language)
 
 [Setting exercise goal](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/10.Other-Features#setting-exercise-goal)
@@ -69,4 +67,4 @@ Sport Connectivity
 
 Photovoltaic
 
-Cricket
+[Cricket Match](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki/12.Customized-features#cricket-match)
